@@ -1,0 +1,141 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.main-container {
+  min-height: 100vh;
+  background-color: #152850;
+  background-size: cover;
+  min-width: 100vw;
+}
+
+.upper-main-card {
+  display: flex;
+  flex-direction: column;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 30px;
+  height: 150px;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.main-heading {
+  font-size: 25px;
+  color: #ffffff;
+}
+
+.singer-para {
+  font-size: 20px;
+  color: #ffffff;
+  margin-top: 10px;
+}
+
+.song-playlist-input-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.playlist-heading-main {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.input-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  background-color: transparent;
+  background-size: conver;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  height: 30px;
+  width: 200px;
+  padding: 10px;
+}
+
+.input-style {
+  font-size: 18px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  width: 155px;
+  color: #cbd5e1;
+}
+
+.search-btn {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-style {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.list-item-container {
+  padding: 10px;
+}
+
+.no-song-heading {
+  font-size: 25px;
+  color: #ffffff;
+  text-align: center;
+  margin-top: 30%;
+}
+
+@media screen and (min-width: 767px) {
+  .upper-main-card {
+    height: 320px;
+    width: 100%;
+  }
+
+  .main-heading {
+    font-size: 30px;
+  }
+
+  .singer-para {
+    font-size: 25px;
+  }
+
+  .song-playlist-input-card {
+    padding: 20px;
+  }
+
+  .playlist-heading-main {
+    font-size: 27px;
+  }
+
+  .input-card {
+    border: 2px solid #cbd5e1;
+    height: 32px;
+    width: 250px;
+  }
+
+  .input-style {
+    width: 200px;
+  }
+
+  .list-item-container {
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .no-song-heading {
+    font-size: 27px;
+    margin-top: 5%;
+  }
+}

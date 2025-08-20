@@ -1,0 +1,98 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: 0px;
+}
+
+.list-item-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  font-family: Roboto;
+}
+
+.track-img-heading-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.track-img {
+  height: 60px;
+  width: 80px;
+  border-radius: 6px;
+}
+
+.track-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.track-genre {
+  font-size: 15px;
+  color: #3b82f6;
+}
+
+.track-duration-icon-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.duration-style {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.delete-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-icon {
+  font-size: 19px;
+  color: #ffffff;
+}
+
+@media screen and (min-width: 767px) {
+  .list-item-card {
+    padding: 15px;
+  }
+
+  .track-img-heading-card {
+    gap: 30px;
+  }
+
+  .track-img {
+    height: 80px;
+    width: 160px;
+    border-radius: 10px;
+  }
+
+  .track-title {
+    font-size: 25px;
+    margin-bottom: 20px;
+  }
+
+  .track-genre {
+    font-size: 18px;
+  }
+
+  .track-duration-icon-card {
+    gap: 20px;
+  }
+
+  .duration-style {
+    font-size: 19px;
+  }
+
+  .delete-icon {
+    font-size: 20px;
+  }
+}
